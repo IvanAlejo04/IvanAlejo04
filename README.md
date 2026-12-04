@@ -6,8 +6,7 @@
 
 **Embedded Systems · FPGA · Bare-Metal Firmware**
 
-RTL design on the Tang Nano 9K · Bare-metal firmware on STM32 and ARM Cortex-M  
-Digital logic, register-level programming, and low-level system design.
+Bare-metal firmware on STM32 and ARM Cortex-M , register-level programming, and low-level system design.
 
 [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/ivnnnaljo/?hl=en)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230A66C2.svg?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/feed/)
@@ -24,10 +23,6 @@ Digital logic, register-level programming, and low-level system design.
 
 `STM32` &nbsp; `ARM Cortex-M`
 
-### FPGA
-
-`Tang Nano 9K` &nbsp; `GOWIN EDA` &nbsp; `RTL Design`
-
 ### Tools
 
 `VS Code` &nbsp; `STM32CubeIDE`
@@ -38,21 +33,7 @@ Digital logic, register-level programming, and low-level system design.
 
 | Hardware & Logic | Interfaces |
 |---|---|
-| Embedded Systems | Sensor Interfaces |
-| FPGA Design | SPI · I²C · UART |
-| Digital Logic | Register-Level Programming |
-
----
-
-### Proficiency
-
-```
----------------------------------
-| Embedded C      ████████  80% |
-| Verilog         ██████    65% |
-| ARM Assembly    █         10% |
----------------------------------
-```
+| Embedded Systems | Sensor Interfaces | SPI · I²C · UART | Register-Level Programming |
 
 ---
 
