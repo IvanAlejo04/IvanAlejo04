@@ -1,10 +1,8 @@
-<div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=16&pause=1200&color=4A90D9&center=true&vCenter=true&width=520&lines=Designing+RTL+on+FPGA;Writing+Firmware+for+STM32;Speaking+the+language+of+registers" alt="Typing SVG" />
 
 # Ivan Alejo
 
-**Embedded Systems · FPGA · Bare-Metal Firmware**
+**Embedded Systems · Bare-Metal Firmware**
 
 Bare-metal firmware on STM32 and ARM Cortex-M , register-level programming, and low-level system design.
 
